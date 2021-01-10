@@ -1,0 +1,1 @@
+Hier entsteht die Dokumentation zum Aufbau meines Smarthomes
