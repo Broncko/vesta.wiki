@@ -19,6 +19,6 @@
 
 # Komponentensicht
 
-[[/doc/smarthome systemarchitektur.png|Überblick Systemarchitektur]]
+[[https://github.com/Broncko/vesta/blob/main/doc/smarthome%20systemarchitektur.png|Überblick Systemarchitektur]]
 
 # Bausteinsichten
