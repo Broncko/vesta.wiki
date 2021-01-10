@@ -19,4 +19,6 @@
 
 # Komponentensicht
 
+![Überblick Systemarchitektur](doc/smarthome systemarchitektur.png)
+
 # Bausteinsichten
