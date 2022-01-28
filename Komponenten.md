@@ -28,3 +28,10 @@ Bietet eine UI um Regelbasierte Abläufe zu erstellen und auszuführen
 
 ## Betrieb
 Web-UI lauscht auf Port 1880
+
+# Homegear
+
+## Zweck
+Stellt eine Schicht zur Konnektivität via Funk-Protokollen (eg. 868MHz, 433MHz, etc.) dar. Integriert EQ3 Komponenten (Homematic, Max!)
+
+## Betrieb
